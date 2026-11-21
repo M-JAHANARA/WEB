@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M.JAHANARA</title>
+
+    <meta name="description" content="M.JAHANARA؛ دنیای برنامه‌نویسی، هوش مصنوعی و امنیت سایبری">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<style>
+
+/* GOOGLE FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+
+
+/* ROOT VARIABLES */
+
+:root {
+    --bg: #08090d;
+    --surface: #11131a;
+    --surface-light: #191c25;
+
+    --primary: #ff1744;
+    --primary-dark: #b00028;
+
+    --text: #f5f5f5;
+    --muted: #9296a3;
+
+    --border: rgba(255,255,255,0.08);
+
+    --shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+/* BODY */
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(255,23,68,0.07),
+            transparent 35%
+        ),
+        var(--bg);
+
+    color: var(--text);
+
+    line-height: 1.9;
+
+    direction: rtl;
+
+    min-height: 100vh;
+}
+
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+
+/* SELECTION */
+
+::selection {
+    background: var(--primary);
+    color: white;
+}
+
+
+/* HEADER */
+
+header {
+    width: 100%;
+
+    padding: 35px 8%;
+
+    background: rgba(8,9,13,0.95);
+
+    border-bottom: 1px solid var(--border);
+
+    text-align: center;
+
+    position: relative;
+}
+
+header h1 {
+    font-size: 38px;
+
+    font-weight: 900;
+
+    color: var(--primary);
+
+    letter-spacing: 3px;
+
+    text-shadow: 0 0 20px rgba(255,23,68,0.4);
+}
+
+header p {
+    color: var(--muted);
+
+    margin: 5px 0 25px;
+
+    font-size: 14px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 35px;
+
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--text);
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    display: inline-block;
+
+    position: relative;
+
+    transition: color 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+
+    bottom: -7px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--primary);
+
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+
+/* MAIN */
+
+main {
+    width: 84%;
+
+    max-width: 1250px;
+
+    margin: 60px auto;
+}
+
+
+/* SECTION */
+
+section {
+    background: var(--surface);
+
+    padding: 35px;
+
+    margin-bottom: 30px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 18px;
+
+    box-shadow: var(--shadow);
+
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+section:hover {
+    border-color: rgba(255,23,68,0.4);
+
+    transform: translateY(-4px);
+}
+
+section h2 {
+    font-size: 25px;
+
+    margin-bottom: 20px;
+
+    color: var(--primary);
+
+    position: relative;
+
+    padding-right: 15px;
+}
+
+section h2::before {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+
+    top: 10px;
+
+    width: 4px;
+
+    height: 25px;
+
+    background: var(--primary);
+
+    border-radius: 5px;
+}
+
+section p {
+    color: #c4c6ce;
+
+    font-size: 15px;
+}
+
+
+/* ARTICLES */
+
+article {
+    background: var(--surface-light);
+
+    padding: 25px;
+
+    margin-top: 20px;
+
+    border-radius: 14px;
+
+    border: 1px solid var(--border);
+
+    transition: all 0.3s ease;
+}
+
+article:hover {
+    border-color: var(--primary);
+
+    box-shadow: 0 5px 25px rgba(255,23,68,0.12);
+
+    transform: translateX(-5px);
+}
+
+article h3 {
+    color: #fff;
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+}
+
+article p {
+    color: var(--muted);
+
+    margin-bottom: 15px;
+}
+
+article a {
+    display: inline-block;
+
+    color: var(--primary);
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: color 0.3s ease;
+}
+
+article a:hover {
+    color: #fff;
+}
+
+
+/* ASIDE */
+
+aside {
+    background: linear-gradient(
+        135deg,
+        #171923,
+        #0d0e14
+    );
+
+    border: 1px solid var(--border);
+
+    border-right: 4px solid var(--primary);
+
+    border-radius: 18px;
+
+padding: 30px;
+
+    margin-bottom: 30px;
+
+    box-shadow: var(--shadow);
+}
+
+aside h2 {
+    color: var(--primary);
+
+    font-size: 23px;
+
+    margin-bottom: 20px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    padding: 12px 15px;
+
+    margin-bottom: 8px;
+
+    background: rgba(255,255,255,0.03);
+
+    border-radius: 8px;
+
+    color: #ccc;
+
+    transition: all 0.3s ease;
+}
+
+aside li:hover {
+    background: rgba(255,23,68,0.12);
+
+    color: var(--primary);
+
+    padding-right: 25px;
+}
+
+
+/* CONTACT */
+
+#contact p {
+    margin-bottom: 10px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #050609;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    color: var(--muted);
+}
+
+footer p:first-child {
+    color: var(--primary);
+
+    font-size: 25px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+}
+
+footer p:nth-child(2) {
+    color: #fff;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+
+/* FOCUS ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 2px solid var(--primary);
+
+    outline-offset: 5px;
+
+    border-radius: 4px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    header p {
+        font-size: 12px;
+    }
+
+    nav {
+        gap: 15px 22px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 92%;
+
+        margin: 30px auto;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    section p {
+        font-size: 14px;
+    }
+
+    article {
+        padding: 18px;
+    }
+
+    article h3 {
+        font-size: 17px;
+    }
+
+    aside {
+        padding: 22px;
+    }
+
+    footer {
+        padding: 30px 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+}
+
+</style>
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>M.JAHANARA</h1>
+
+        <p>به دنیای برنامه‌نویسی و فناوری خوش آمدید</p>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <a href="#home">صفحه اصلی</a>
+            <a href="#about">درباره ما</a>
+            <a href="#articles">مقالات</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HOME -->
+        <section id="home">
+
+            <h2>دنیای برنامه‌نویسی</h2>
+
+            <p>
+                برنامه‌نویسی هنر حل مسئله و ساختن ایده‌های جدید
+                با استفاده از زبان‌های کامپیوتری است.
+                با یادگیری فناوری می‌توان آینده‌ای متفاوت ساخت.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about">
+
+            <h2>درباره ما</h2>
+
+            <p>
+                M.JAHANARA یک مجموعه علاقه‌مند به برنامه‌نویسی،
+                هوش مصنوعی، امنیت سایبری و فناوری اطلاعات است.
+                هدف ما یادگیری، توسعه و ساخت فناوری‌های جدید است.
+            </p>
+
+        </section>
+
+
+        <!-- ARTICLES -->
+        <section id="articles">
+
+            <h2>آخرین مقالات</h2>
+
+            <article>
+
+                <h3>آشنایی با زبان Python</h3>
+
+                <p>
+                    پایتون یکی از محبوب‌ترین زبان‌های برنامه‌نویسی
+                    برای توسعه نرم‌افزار، تحلیل داده و هوش مصنوعی است.
+                </p>
+
+                <a href="#">ادامه مطلب ←</a>
+
+            </article>
+
+
+            <article>
+
+                <h3>آشنایی با HTML</h3>
+
+                <p>
+                    HTML زبان نشانه‌گذاری استاندارد برای ساختاردهی
+                    صفحات وب و ایجاد اسکلت اصلی وب‌سایت است.
+                </p>
+
+                <a href="#">ادامه مطلب ←</a>
+
+            </article>
+
+
+            <article>
+
+                <h3>امنیت سایبری چیست؟</h3>
+
+                <p>
+                    امنیت سایبری مجموعه‌ای از روش‌ها و فناوری‌ها
+                    برای محافظت از سیستم‌ها، شبکه‌ها و اطلاعات است.
+                </p>
+
+                <a href="#">ادامه مطلب ←</a>
+
+            </article>
+
+        </section>
+
+
+        <!-- ASIDE -->
+        <aside>
+
+            <h2>دسته‌بندی مطالب</h2>
+
+            <ul>
+                <li>برنامه‌نویسی</li>
+                <li>هوش مصنوعی</li>
+                <li>امنیت سایبری</li>
+                <li>طراحی وب</li>
+                <li>شبکه و لینوکس</li>
+            </ul>
+
+        </aside>
+
+
+        <!-- CONTACT -->
+        <section id="contact">
+
+            <h2>ارتباط با ما</h2>
+
+            <p>ایمیل: info@example.com</p>
+
+            <p>وب‌سایت: www.example.com</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>M.JAHANARA</p>
+
+        <p>Think. Analyze. Protect.</p>
+
+        <p>تمام حقوق محفوظ است.</p>
+
+        <p>Copyright © 2026 M.JAHANARA</p>
+
+    </footer>
+
+</body>
+
+</html>
