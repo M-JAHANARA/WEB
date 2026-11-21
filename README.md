@@ -32,6 +32,15 @@ WEB/
 │
 ├── portofilo/
 │   └── Portfolio Projects
+│   
+├── Shop/
+│   └── Shop Projects
+│   
+├── music-player-site/
+│   └── music-player-site Projects
+│   
+├── barber-booking/
+│   └── barber-booking Projects
 │
 ├── school_homework/
 │   └── Programming Exercises
